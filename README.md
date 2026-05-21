@@ -22,12 +22,11 @@
 
 I solve vulnerable machines on platforms like **HackTheBox**, **TryHackMe**, **DockerLabs**, and **TheHackersLabs**, documenting each step in detailed writeups.
 
-📁 **[View my CTF Writeups → 111 machines documented](https://github.com/Gangster-PC/Maquinas_Laboratorios)**
+📁 **[View my CTF Writeups →](https://github.com/Gangster-PC/Maquinas_Laboratorios)**
 
-| Platform | Machines |
-|---|:---:|
-| 🐳 DockerLabs | 70 |
-| 🧪 TheHackersLabs | 41 |
+**Platforms I practice on:**
+- 🐳 **DockerLabs** (Easy to Advanced)
+- 🧪 **TheHackersLabs** (Beginner to Advanced)
 
 **Skills practiced:** Reconnaissance · Enumeration · Web Exploitation · Privilege Escalation · Linux & Windows Post-Exploitation
 
@@ -56,10 +55,6 @@ I solve vulnerable machines on platforms like **HackTheBox**, **TryHackMe**, **D
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gangster-PC&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gangster-PC&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
@@ -69,7 +64,7 @@ I solve vulnerable machines on platforms like **HackTheBox**, **TryHackMe**, **D
 
 <p align="center">
   <a href="mailto:sleidermorales@gmail.com"><img src="https://img.shields.io/badge/Email-sleidermorales%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <!-- <a href="https://www.linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
   <a href="https://www.upwork.com/freelancers/yourprofile"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a>
 </p>
 
